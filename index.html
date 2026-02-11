@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethereal Jewelry | Handcrafted Elegance</title>
+    <style>
+        /* --- General Styles --- */
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            background: #fff;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            margin: 0;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #666;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 60vh;
+            background: #e0dcd5 url('https://images.unsplash.com/photo-1515562141207-7a18b5ce7142?auto=format&fit=crop&w=1500&q=80') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 40px;
+            backdrop-filter: blur(5px);
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        /* --- Product Grid --- */
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 1.8rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: #fff;
+            border: 1px solid #eee;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            font-size: 1.1rem;
+            margin: 15px 0 5px;
+        }
+
+        .product-card p {
+            color: #b58d3d; /* Gold color */
+            font-weight: bold;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 50px;
+        }
+
+        .cta-button {
+            background: #b58d3d;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>RANAYA</h1>
+        <h4>THE GOLDEN LINEAGE</h4>
+        <nav>
+            <a href="#">Shop</a>
+            <a href="#">Our Story</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Timeless Beauty</h2>
+            <p>Handcrafted pieces for your most precious moments.</p>
+            <a href="#" class="cta-button">View Collection</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">Featured Pieces</h2>
+        <div class="grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=500&q=60" alt="Ring">
+                <h3>Solitaire Gold Ring</h3>
+                <p>$1,200</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=500&q=60" alt="Necklace">
+                <h3>Pearl Essence Pendant</h3>
+                <p>$850</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1635767790474-123447a9ec7f?auto=format&fit=crop&w=500&q=60" alt="Earrings">
+                <h3>Diamond Studs</h3>
+                <p>$2,100</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Ethereal Jewelry Co.</p>
+        <p>Follow us on Instagram | Pinterest</p>
+    </footer>
+
+</body>
+</html>
